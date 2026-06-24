@@ -1,0 +1,6 @@
+{
+  "name": "Food Macro & Calorie Counter",
+  "description": "An app to count your food macros and calories in real-time using photo analysis, track daily meals, and get Indian everyday recipe recommendations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
